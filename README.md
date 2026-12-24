@@ -5,6 +5,7 @@
 <h1 align="center">ReelShot Studio</h1>
 <p align="center">Edit on your terms.</p>
 <p align="center">Windows | Built with Rust | Offline-first | Alpha preview</p>
+<p align="center"><a href="https://reelshotstudio.pages.dev/">Official website & interactive preview</a></p>
 
 ## Why I'm building ReelShot
 
