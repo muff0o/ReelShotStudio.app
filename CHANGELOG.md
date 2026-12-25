@@ -2,6 +2,18 @@
 
 These notes describe progress in internal alpha builds, not public releases.
 
+## 25 December 2026
+
+[Read the latest development update](DEVLOG_2026-12-25.md).
+
+- Improved drag-and-drop, automatic video layers, direct preview controls, transition resizing and playback restart.
+- Added rounded corners for overlays and streamlined frequently used editor settings.
+- Improved local project recovery, media-tool discovery and safety checks.
+- Latest internal Windows smoke test: 18/18 checks passed on the development PC.
+- Tested a separate, motion-based Smart Reframe prototype; editor integration is not yet available.
+
+Preparing the installer and wider hardware validation before closed testing. No public download is available yet.
+
 ## 24 December 2026
 
 [See the illustrated development update](DEVLOG_2026-12-24.md).
