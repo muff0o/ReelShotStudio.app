@@ -21,7 +21,7 @@ I'm making this on my own and learning as I go. ReelShot is still in development
 
 *Screenshot from a working Windows build with AI-generated demo artwork.*
 
-The Windows alpha supports multi-track editing, offline captions and local Full HD MP4 export.
+The internal Windows alpha supports multi-track editing, offline captions with an installed speech model, and local Full HD MP4 export. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
 
 ### Smart Edit
 
@@ -45,13 +45,19 @@ The Windows alpha supports multi-track editing, offline captions and local Full 
 
 The source artwork was generated with AI. The color treatment and transition were rendered in ReelShot.
 
-This is an alpha preview, not a finished release. I'm still working on stability, performance and the editing workflow. I'll share a demo when it's ready.
+### Smart Reframe (prototype)
+
+I'm experimenting with local, motion-based framing of a user-selected region for vertical videos. [Watch the prototype demonstration on X](https://x.com/reelshotstudio/status/2136489010168013030). This is a separate prototype using procedural test footage, not yet integrated into the editor.
+
+### Current status
+
+The latest internal Windows build passed 18 of 18 smoke checks on my test setup. I'm preparing an installer and testing the application on different Windows configurations before inviting closed-alpha testers. There is no public download yet.
 
 ## Follow the development
 
-Watch the teaser on the [ReelShot Studio YouTube channel](https://www.youtube.com/@ReelShot.Studio).
+Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/reelshotstudio).
 
-[Latest devlog](DEVLOG_2026-12-24.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
+[Latest devlog](DEVLOG_2026-12-25.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 
