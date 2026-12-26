@@ -49,15 +49,19 @@ The source artwork was generated with AI. The color treatment and transition wer
 
 I'm experimenting with local, motion-based framing of a user-selected region for vertical videos. [Watch the prototype demonstration on X](https://x.com/reelshotstudio/status/2136489010168013030). This is a separate prototype using procedural test footage, not yet integrated into the editor.
 
+### Automatic captions (in progress)
+
+I'm testing local Whisper recognition in Polish and English, including custom vocabulary, word timing and captions that follow the edited timeline. The language model runs on the user's computer. Quality and workflow validation are still in progress.
+
 ### Current status
 
-The latest internal Windows build passed 18 of 18 smoke checks on my test setup. I'm preparing an installer and testing the application on different Windows configurations before inviting closed-alpha testers. There is no public download yet.
+The latest validated internal Windows build passed 148 UI tests, 27 browser workflow tests and a real desktop editing session, including project recovery and Full HD MP4 export. These are results on my development PC. A local test installer exists for an earlier build; clean installation and wider hardware validation are still outstanding. There is no public download yet.
 
 ## Follow the development
 
 Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/reelshotstudio).
 
-[Latest devlog](DEVLOG_2026-12-25.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
+[Latest devlog](DEVLOG_2026-12-26.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 
