@@ -9,7 +9,7 @@ These notes describe progress in internal alpha builds, not public releases.
 - Validated a new internal Windows build with actual editing, project recovery, animations, effects, audio, subtitles and Full HD MP4 export.
 - Improved recovery guards, export overwrite protection, linked editing, playback and keyframe continuity.
 - Started real Polish and English offline speech recognition comparisons, including a custom vocabulary and word timing. Caption quality work is still in progress.
-- Next: a cleaner, modular interface with advanced controls available on demand.
+- Continued the modular workspace redesign and strengthened protection of original source media and project saves. Further editing tools and independent QA are in progress.
 
 ## 25 December 2026
 

@@ -6,7 +6,7 @@ labels: ''
 assignees: ''
 ---
 
-**ReelShot build and Windows version**
+**CutBold build and Windows version**
 
 **Hardware (CPU, GPU and RAM, if relevant)**
 

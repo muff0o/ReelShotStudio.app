@@ -1,8 +1,8 @@
-# ReelShot Studio — development overview
+# CutBold Studio — development overview
 
 Updated 26 December 2026
 
-ReelShot Studio is an offline-first video editor for Windows. I'm building a workspace that is easy to understand without taking away the precision an experienced editor needs.
+CutBold Studio is an offline-first video editor for Windows. I'm building a workspace that is easy to understand without taking away the precision an experienced editor needs.
 
 This branch is a public development notebook, not the editor's source code or a download. It shows what works in internal builds, what still needs work, and what comes later.
 
@@ -25,4 +25,4 @@ First, complete the core editing workflow and protect users' original files and 
 
 There is no public alpha download yet and no promised release date. I want to get the editor right rather than rush out something unfinished.
 
-[Official website](https://reelshotstudio.pages.dev/) · [Follow on X](https://x.com/reelshotstudio) · [Public project page](https://github.com/muff0o/ReelShotStudio.app)
+[Official website](https://reelshotstudio.pages.dev/) · [Follow on X](https://x.com/OwnCutStudio) · [Public project page](https://github.com/muff0o/CutBoldStudio.app)
