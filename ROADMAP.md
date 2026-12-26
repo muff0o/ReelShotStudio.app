@@ -3,14 +3,16 @@
 ReelShot Studio is a Rust-powered, offline-first video editor for Windows. These are development priorities, not release dates or promises that every feature is already available.
 
 ## Now — Preparing for closed alpha
-- Assemble a Windows installer and validate it on a clean Windows setup, without developer tools.
+- Repackage the updated editor and validate installation on a clean Windows setup, without developer tools.
 - Complete distribution checks, local media-tool setup and user-facing instructions for caption models.
 - Test preview playback, seeking, audio and export on different Windows hardware, including longer projects.
-- Improve the editing workflow and solve issues found during internal testing.
+- Simplify the interface: fewer duplicated controls, modular panels and advanced options on demand.
+- Finish local Polish and English automatic caption validation, including custom vocabulary and word timing.
 
 ## Recently completed in internal builds
 - Media-to-timeline drag-and-drop, automatic video layers, direct preview controls and rounded corners.
-- Transition duration adjustment, playback restart, project recovery improvements and a clearer workspace.
+- Transition duration adjustment, playback restart, safer project recovery and a clearer workspace.
+- Internal desktop build validation including real editing, recoverable autosave, keyframe continuity, audio and MP4 export.
 - A separate selected-region tracking prototype for vertical reframing. This is not integrated into the editor yet.
 
 ## Next — A smoother creator workflow
