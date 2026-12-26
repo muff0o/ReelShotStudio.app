@@ -1,8 +1,8 @@
 # Feedback
 
-ReelShot Studio is a solo project in active development. I'd love to hear what makes editing easier or harder for you.
+CutBold Studio is a solo project in active development. I'd love to hear what makes editing easier or harder for you.
 
-- Share an editing workflow or feature idea in [Issues](https://github.com/muff0o/ReelShotStudio.app/issues).
+- Share an editing workflow or feature idea in [Issues](https://github.com/muff0o/CutBoldStudio.app/issues).
 - If you have access to a test build, report reproducible bugs with steps, expected behaviour and basic system details.
 - Check existing reports before opening a new one.
 - Please keep feedback constructive and respectful.

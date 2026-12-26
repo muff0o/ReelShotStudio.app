@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="assets/reelshot-mark.png" width="100" alt="ReelShot Studio logo">
+  <img src="assets/reelshot-mark.png" width="100" alt="CutBold Studio logo">
 </p>
 
-<h1 align="center">ReelShot Studio</h1>
+<h1 align="center">CutBold Studio</h1>
 <p align="center">Edit on your terms.</p>
-<p align="center">Windows | Built with Rust | Offline-first | Alpha preview</p>
+<p align="center">Windows | Built with Rust | Offline-first | In development</p>
 <p align="center"><a href="https://reelshotstudio.pages.dev/">Official website & interactive preview</a></p>
 
-## Why I'm building ReelShot
+## Why I'm building CutBold
 
 I'm not a programmer. I'm building my own video editor because I want to make something I'd actually enjoy using.
 
 I'm tired of subscriptions. I want users to have an editor of their own, learn it and use it without constantly paying. It should be easy to use, but still give you plenty of room to create.
 
-I'm making this on my own and learning as I go. ReelShot is still in development, but I'm taking it seriously.
+I'm making this on my own and learning as I go. CutBold is still in development, but I'm taking it seriously.
 
-## A look at the current alpha
+## A look at an earlier internal build
 
-![Actual ReelShot Studio alpha editor](assets/editor-alpha.png)
+![Actual earlier internal editor build](assets/editor-alpha.png)
 
-*Screenshot from a working Windows build with AI-generated demo artwork.*
+*Screenshot from an earlier working Windows build, before the name change. The demo artwork was AI-generated.*
 
 The internal Windows alpha supports multi-track editing, offline captions with an installed speech model, and local Full HD MP4 export. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
 
@@ -43,11 +43,11 @@ The internal Windows alpha supports multi-track editing, offline captions with a
 
 *Three frames from a one-second Slide Left export.*
 
-The source artwork was generated with AI. The color treatment and transition were rendered in ReelShot.
+The source artwork was generated with AI. The color treatment and transition were rendered in CutBold.
 
 ### Smart Reframe (prototype)
 
-I'm experimenting with local, motion-based framing of a user-selected region for vertical videos. [Watch the prototype demonstration on X](https://x.com/reelshotstudio/status/2136489010168013030). This is a separate prototype using procedural test footage, not yet integrated into the editor.
+I'm experimenting with local, motion-based framing of a user-selected region for vertical videos. [Watch the prototype demonstration on X](https://x.com/i/status/2136489010168013030). This is a separate prototype using procedural test footage, not yet integrated into the editor.
 
 ### Automatic captions (in progress)
 
@@ -55,19 +55,19 @@ I'm testing local Whisper recognition in Polish and English, including custom vo
 
 ### Current status
 
-The latest validated internal Windows build passed 148 UI tests, 27 browser workflow tests and a real desktop editing session, including project recovery and Full HD MP4 export. These are results on my development PC. A local test installer exists for an earlier build; clean installation and wider hardware validation are still outstanding. There is no public download yet.
+An earlier validated internal Windows build passed 148 UI tests and 27 browser workflow tests, followed by a real editing session. Since then I have simplified the workspace, improved safeguards for original footage and project files, and separated development workstreams. The editor is still being refined and tested; the current installer is not a public release. There is no public download or announced release date yet.
 
 ## Follow the development
 
-Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/reelshotstudio).
+Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/OwnCutStudio).
 
-[Latest devlog](DEVLOG_2026-12-26.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
+[Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-26.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 
 ## Support the project
 
-My current goal is **$150** for AI coding tools to help me develop and test the editor. You can [support ReelShot on Ko-fi](https://ko-fi.com/reelshotstudio) or [star the project on GitHub](https://github.com/muff0o/ReelShotStudio.app).
+My current goal is **$150** for AI coding tools to help me develop and test the editor. You can [support CutBold on Ko-fi](https://ko-fi.com/reelshotstudio) or [star the project on GitHub](https://github.com/muff0o/CutBoldStudio.app).
 
 The source code is private for now. This repository is for development updates and feedback.
 
@@ -75,4 +75,4 @@ The source code is private for now. This repository is for development updates a
 
 reelshotstudio.app@gmail.com
 
-Copyright 2026 ReelShot Studio. All rights reserved.
+Copyright 2026 CutBold Studio. All rights reserved.
