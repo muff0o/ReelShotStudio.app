@@ -25,4 +25,4 @@ First, complete the core editing workflow and protect users' original files and 
 
 There is no public alpha download yet and no promised release date. I want to get the editor right rather than rush out something unfinished.
 
-[Official website](https://reelshotstudio.pages.dev/) · [Follow on X](https://x.com/OwnCutStudio) · [Public project page](https://github.com/muff0o/CutBoldStudio.app)
+[Official website](https://cutboldstudio.pages.dev/) · [Follow on X](https://x.com/OwnCutStudio) · [Public project page](https://github.com/muff0o/CutBoldStudio.app)
