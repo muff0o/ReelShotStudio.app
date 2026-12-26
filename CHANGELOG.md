@@ -2,9 +2,18 @@
 
 These notes describe progress in internal alpha builds, not public releases.
 
+## 26 December 2026
+
+[Read the latest development update](DEVLOG_2026-12-26.md).
+
+- Validated a new internal Windows build with actual editing, project recovery, animations, effects, audio, subtitles and Full HD MP4 export.
+- Improved recovery guards, export overwrite protection, linked editing, playback and keyframe continuity.
+- Started real Polish and English offline speech recognition comparisons, including a custom vocabulary and word timing. Caption quality work is still in progress.
+- Next: a cleaner, modular interface with advanced controls available on demand.
+
 ## 25 December 2026
 
-[Read the latest development update](DEVLOG_2026-12-25.md).
+[Read the development update](DEVLOG_2026-12-25.md).
 
 - Improved drag-and-drop, automatic video layers, direct preview controls, transition resizing and playback restart.
 - Added rounded corners for overlays and streamlined frequently used editor settings.
