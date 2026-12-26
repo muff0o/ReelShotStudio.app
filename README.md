@@ -5,7 +5,7 @@
 <h1 align="center">CutBold Studio</h1>
 <p align="center">Edit on your terms.</p>
 <p align="center">Windows | Built with Rust | Offline-first | In development</p>
-<p align="center"><a href="https://reelshotstudio.pages.dev/">Official website & interactive preview</a></p>
+<p align="center"><a href="https://cutboldstudio.pages.dev/">Official website & interactive preview</a></p>
 
 ## Why I'm building CutBold
 
